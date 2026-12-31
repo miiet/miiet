@@ -1,60 +1,21 @@
-<div align="center">
+<a href="https://miiet.github.io/miiet-portfolio/"><img src="banner.svg" width="100%" alt="Sumit Kumar, data analyst, UK. I find the records that need attention. See my full portfolio."></a>
 
-# SUMIT KUMAR
-### DATA ANALYST · BUSINESS INTELLIGENCE · ANALYTICS ENGINEERING
-**Doncaster, UK · MSc Data Science (Merit), University of Sheffield**
+<p align="center">
+<a href="https://miiet.github.io/miiet-portfolio/"><img src="button-portfolio.svg" height="46" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/sumit-kumar-miiet"><img src="button-linkedin.svg" height="46" alt="LinkedIn"></a>
+<a href="mailto:14sumit06@gmail.com"><img src="button-email.svg" height="46" alt="Email me"></a>
+</p>
 
-[Portfolio website](https://miiet.github.io/miiet-portfolio/) · [LinkedIn](https://linkedin.com/in/sumit-kumar-miiet) · [Repositories](https://github.com/miiet?tab=repositories)
+### My work at a glance
 
-![Portfolio concept and analytics case-study overview](assets/portfolio-concept.png)
+<table>
+<tr><td><b>Now</b></td><td>Data reporting and inventory analytics at <b>Tesco</b></td></tr>
+<tr><td><b>Before</b></td><td>Data analyst at <b>Wipro</b>, junior data reporting analyst at <b>TCS</b></td></tr>
+<tr><td><b>Results</b></td><td>Helped cut missed service deadlines by <b>6%</b>. Investigated gaps in <b>2,000+</b> employee records before a payroll migration.</td></tr>
+<tr><td><b>Dissertation</b></td><td>Who uses digital health tools? <b>7,120</b> people from the Health Survey for England</td></tr>
+<tr><td><b>Project</b></td><td>Fuel poverty risk: found <b>961 of 1,002</b> at-risk homes in a 10,000-home test</td></tr>
+<tr><td><b>Tools</b></td><td>SQL, Power BI, Python, Excel</td></tr>
+<tr><td><b>Degree</b></td><td>MSc Data Science, Merit, University of Sheffield</td></tr>
+</table>
 
-</div>
-
-## I turn operational complexity into clear decisions.
-
-I'm a data analyst working in Tesco's distribution operations, with previous experience at Wipro and Tata Consultancy Services. My work connects SQL and Python analysis, data quality, KPI reporting, Power BI and applied machine learning to business decisions.
-
-| 50,000+ | 7,000+ | 6% |
-|:--|:--|:--|
-| UK housing records modelled in fuel poverty project | Public health records analysed in MSc dissertation | SLA breach reduction I contributed to at TCS |
-
-## Selected case studies
-
-### 01 / Fuel poverty risk prediction
-**Explainable machine learning · ~0.95 ROC-AUC**
-
-Built a risk-prediction workflow over 50,000+ UK housing and socioeconomic records. Benchmarked Logistic Regression, LightGBM, XGBoost and CatBoost; applied feature engineering, leakage controls, threshold optimisation and SHAP explanations.
-
-`Python` `scikit-learn` `LightGBM` `XGBoost` `CatBoost` `SHAP`
-
-### 02 / Digital health literacy analytics pipeline
-**MSc dissertation · 7,000+ public health records**
-
-Built an ingestion-to-dashboard pipeline covering cleaning, feature engineering, statistical modelling and Power BI reporting. Documented Logistic Regression, Decision Tree and Gradient Boosting workflows for reproducibility and communicated findings to a non-technical audience.
-
-`Python` `SQL` `Power BI` `scikit-learn`
-
-## Experience
-
-- **Tesco | Data Reporting & Inventory Analytics** · Doncaster · Oct 2024–Present: supplier and stock reporting, daily/weekly/period-end KPIs, inventory reconciliation, exceptions, root-cause investigation and operational decision support.
-- **Wipro | Junior Data Analyst** · Pune · Jan 2023–Mar 2024: SQL/Python migration validation for ManpowerGroup, investigation of gaps affecting 2,000+ employee records, regional mapping, Active Directory exceptions, Jira and Power BI dashboards.
-- **Tata Consultancy Services | Junior Data Reporting Analyst** · Pune · Mar 2021–Mar 2022: ServiceNow SQL analysis, P1–P4 SLA dashboards, Excel KPI reporting and contribution to a 6% reduction in SLA breaches.
-- **Think & Learn (BYJU'S) | Python Developer Intern** · Bangalore · Aug–Nov 2020: Python/SQL data preparation, forecasting support and validation automation.
-
-## Technical practice
-
-| Domain | Methods and tools |
-|---|---|
-| BI and reporting | SQL, Power BI, DAX, Excel, KPI definition, dashboarding, data storytelling |
-| Data pipelines | Python, Pandas, NumPy, PySpark, Azure Databricks, ETL/ELT, warehousing, multi-source integration, data modelling, validation |
-| Statistics and ML | EDA, regression, statistical modelling, scikit-learn, hypothesis testing, A/B testing, machine learning |
-| Product and delivery | Customer journeys and behaviour, product metrics, OKRs, experimentation, stakeholder management, requirements, Agile/Scrum, Jira, root-cause analysis, commercial awareness |
-
-## Education and credentials
-
-- **MSc Data Science (Merit)** · University of Sheffield · 2024–2025; Academic Representative.
-- **BEng Computer Science & Engineering (CGPA 8.5/10)** · MGM's College of Engineering · 2016–2020.
-- **Lloyds Banking Group via Forage** · Data Science Job Simulation and Data Analytics Job Simulation · Oct 2025.
-- **Oliver Wyman via Forage** · Integrated Consulting Job Simulation · Sep 2025.
-
-<sub>Visual in this file was generated with Microsoft Copilot. Portfolio case studies are descriptions of completed work; live dashboards and source repositories are not implied.</sub>
+**[See the charts and full case studies in my portfolio](https://miiet.github.io/miiet-portfolio/)**
